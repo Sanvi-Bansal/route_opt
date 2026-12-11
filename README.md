@@ -277,28 +277,14 @@ Each user's saved stops and route plans are associated with their account.
 ### 1. Home Page
 <img width="959" height="473" alt="image" src="https://github.com/user-attachments/assets/ab362632-667e-4802-9bc2-b47c964f226c" />
 
-
 ### 2. Authentication
+<img width="959" height="473" alt="image" src="https://github.com/user-attachments/assets/3001972b-667b-40fc-b0bf-39e50d1ff5ec" />
 
-![RouteOpt Authentication](assets/screenshots/authentication.png)
+### 3. Route Optimizer with Optimized Route Results
+<img width="959" height="474" alt="Screenshot 2026-12-11 125014" src="https://github.com/user-attachments/assets/0b924d57-9d91-4fa4-b02b-4fab441839e7" />
 
-### 3. Route Optimizer
-
-![RouteOpt Optimizer](assets/screenshots/optimizer.png)
-
-### 4. Optimized Route Results
-
-![RouteOpt Results](assets/screenshots/results.png)
-
-### 5. Dashboard
-
-![RouteOpt Dashboard](assets/screenshots/dashboard.png)
-
-### 6. React Frontend
-
-![RouteOpt React Frontend](assets/screenshots/react-frontend.png)
-
-> Replace these image paths with screenshots of the actual application. Create the `assets/screenshots/` directory in the repository and add the corresponding images.
+### 4. Dashboard
+<img width="959" height="471" alt="Screenshot 2026-12-11 125126" src="https://github.com/user-attachments/assets/00b5ce23-645c-49bc-8d9d-dfb09d3c68ff" />
 
 ---
 
